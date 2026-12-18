@@ -1,0 +1,10 @@
+{
+  "tier": 2,
+  "name": "daily-driver",
+  "authority": {"push": "free", "merge": "free"},
+  "flags": {"sensitive_data": false, "wave_mode": false, "dormant_production": false, "relaxed_work_loss_guards": false},
+  "floor_wiring": "none",
+  "human_todo": null,
+  "last_reviewed": "2026-12-18",
+  "notes": "PUBLIC repository: every push is a publication, and a public leak is irreversible. T2 for its public consumers. Only fixes, guards and tools with their measured results go here: never secrets, tokens, personal paths or names, private Lumenfold lab material, models, or third-party assets without a licence that allows redistribution. Scan the diff (gitleaks, or a manual secret and path check) before every push. History scanned clean by gitleaks on 2026-12-18 (6 commits). Declared 2026-12-18 by the estate conformance sweep (tier-missing)."
+}
